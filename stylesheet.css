@@ -1,0 +1,16 @@
+.imap-mail-checker-count-label {
+    padding-left: 4px;
+    font-feature-settings: "tnum";
+}
+
+.imap-mail-checker-icon-unread {
+    color: inherit;
+}
+
+.imap-mail-checker-icon-error {
+    color: #e01b24;
+}
+
+.imap-mail-checker-error-text {
+    color: #e01b24;
+}

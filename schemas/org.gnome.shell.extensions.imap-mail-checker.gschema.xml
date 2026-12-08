@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.imap-mail-checker" path="/org/gnome/shell/extensions/imap-mail-checker/">
+    <key name="accounts" type="s">
+      <default>'[]'</default>
+      <summary>Configured IMAP accounts</summary>
+      <description>JSON array of account metadata (host, port, username, folder, per-account overrides). Never contains passwords; those live in the system keyring.</description>
+    </key>
+    <key name="global-poll-interval" type="u">
+      <default>90</default>
+      <summary>Default poll interval in seconds</summary>
+      <description>Used for any account that does not set its own poll interval.</description>
+    </key>
+    <key name="global-notifications-enabled" type="b">
+      <default>true</default>
+      <summary>Show desktop notifications for new mail</summary>
+      <description>Used for any account that does not override notifications individually.</description>
+    </key>
+    <key name="show-zero-counts-in-panel" type="b">
+      <default>true</default>
+      <summary>Show a zero count in the top bar</summary>
+      <description>When false, the panel label is hidden while there is no unread mail.</description>
+    </key>
+    <key name="schema-version" type="u">
+      <default>1</default>
+      <summary>Internal schema version of the accounts JSON blob</summary>
+      <description>Used to migrate the accounts JSON format across extension versions.</description>
+    </key>
+  </schema>
+</schemalist>

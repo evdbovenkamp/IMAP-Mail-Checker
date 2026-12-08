@@ -1,0 +1,8 @@
+{
+  "uuid": "imap-mail-checker@evdbovenkamp.github.io",
+  "name": "IMAP Mail Checker",
+  "description": "Checks multiple IMAP mailboxes for unread mail over secure (IMAPS) connections and shows the totals in the top bar.",
+  "url": "https://github.com/evdbovenkamp/IMAP-Mail-Checker",
+  "settings-schema": "org.gnome.shell.extensions.imap-mail-checker",
+  "shell-version": ["45", "46", "47", "48", "49", "50"]
+}
