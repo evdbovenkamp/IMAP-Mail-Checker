@@ -16,6 +16,8 @@ for unread mail and shows the totals in the top bar.
   `message-new-email` sound-theme event), independent of notifications.
 - Per-account option to accept an invalid/self-signed TLS certificate, for
   self-hosted mail servers - off by default.
+- Optional per-account webmail URL: clicking that account in the menu opens
+  it in your browser.
 - Passwords are stored in the system keyring (libsecret/Secret Service), never
   in plain settings.
 - No build step, no bundler, no subprocess: plain GJS/GLib/Gio modules only.

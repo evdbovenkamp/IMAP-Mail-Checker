@@ -125,6 +125,16 @@ export function buildAccountGroup(settings, account, { onChanged, onDeleted }) {
     });
     group.add(acceptInvalidCertRow);
 
+    const webmailUrlRow = new Adw.EntryRow({
+        title: 'Webmail URL (optional)',
+        text: draft.webmailUrl,
+        show_apply_button: true,
+    });
+    webmailUrlRow.set_tooltip_text('Clicking this account in the menu opens this address in your browser');
+    const applyWebmailUrl = () => { draft.webmailUrl = webmailUrlRow.text.trim(); };
+    webmailUrlRow.connect('apply', applyWebmailUrl);
+    group.add(webmailUrlRow);
+
     saveButton.connect('clicked', () => {
         // Entry rows only update the draft on "apply" (Enter/checkmark); make
         // sure whatever is currently typed is captured even if the user
@@ -133,6 +143,7 @@ export function buildAccountGroup(settings, account, { onChanged, onDeleted }) {
         applyHost();
         applyUsername();
         applyFolder();
+        applyWebmailUrl();
 
         draft.port = Math.round(portRow.value);
         draft.enabled = enabledRow.active;
