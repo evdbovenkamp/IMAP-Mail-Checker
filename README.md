@@ -12,6 +12,8 @@ for unread mail and shows the totals in the top bar.
   periodic `STATUS` check per account.
 - Optional desktop notifications when new mail arrives, on a global or
   per-account basis.
+- Optional short "ping" sound on new mail (the system's own
+  `message-new-email` sound-theme event), independent of notifications.
 - Per-account option to accept an invalid/self-signed TLS certificate, for
   self-hosted mail servers - off by default.
 - Passwords are stored in the system keyring (libsecret/Secret Service), never

@@ -25,6 +25,13 @@ export default class ImapMailCheckerPreferences extends ExtensionPreferences {
             Gio.SettingsBindFlags.DEFAULT);
         generalGroup.add(notificationsRow);
 
+        const soundRow = new Adw.SwitchRow({
+            title: 'Play a sound',
+            subtitle: 'Play a short sound when new mail arrives, independent of notifications',
+        });
+        settings.bind('play-sound-on-new-mail', soundRow, 'active', Gio.SettingsBindFlags.DEFAULT);
+        generalGroup.add(soundRow);
+
         const intervalRow = new Adw.SpinRow({
             title: 'Poll interval (seconds)',
             subtitle: 'Used by accounts that do not set their own interval',

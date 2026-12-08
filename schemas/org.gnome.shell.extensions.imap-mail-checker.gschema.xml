@@ -21,6 +21,11 @@
       <summary>Show a zero count in the top bar</summary>
       <description>When false, the panel label is hidden while there is no unread mail.</description>
     </key>
+    <key name="play-sound-on-new-mail" type="b">
+      <default>true</default>
+      <summary>Play a short sound when new mail arrives</summary>
+      <description>Plays the system's "message-new-email" sound-theme event. Independent of desktop notifications.</description>
+    </key>
     <key name="schema-version" type="u">
       <default>1</default>
       <summary>Internal schema version of the accounts JSON blob</summary>
