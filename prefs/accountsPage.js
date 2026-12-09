@@ -59,6 +59,7 @@ export function buildAccountsPage(settings) {
             pollIntervalSeconds: null,
             notificationsEnabled: null,
             acceptInvalidCert: false,
+            webmailUrl: '',
             enabled: true,
         };
         accounts.push(newAccount);
